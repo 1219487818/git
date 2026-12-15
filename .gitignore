@@ -1,0 +1,51 @@
+# ---------- Windows 系统文件 ----------
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+$RECYCLE.BIN/
+Desktop.ini
+desktop.ini
+*.stackdump
+
+# ---------- Windows 快捷方式 ----------
+*.lnk
+*.url
+
+# ---------- 临时文件 / 崩溃转储 ----------
+*.tmp
+*.temp
+~$*
+*.dmp
+*.mdmp
+*.hdmp
+
+# ---------- Visual Studio / MSBuild ----------
+.vs/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.ipch
+msbuild.log
+*.tlog
+*.binlog
+
+# ---------- JetBrains / VS Code ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ---------- 依赖与缓存 ----------
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
